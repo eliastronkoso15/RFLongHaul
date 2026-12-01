@@ -976,7 +976,7 @@
  },
  "MIA": {
   "city": {
-   "en": "Fort Lauderdale",
+   "en": "Miami",
    "ru": "Форт-Лодердейл",
    "el": "Φορτ Λοντερντέιλ"
   },
@@ -985,7 +985,7 @@
    "ru": "Соединенные Штаты",
    "el": "Ηνωμένες Πολιτείες"
   },
-  "mid": "/m/0rj0z",
+  "mid": "/m/0f2v0",
   "cc": "US",
   "region": "northAmerica"
  },
@@ -4271,5 +4271,20 @@
   "mid": "/m/0hsqf",
   "cc": "KR",
   "region": "asia"
+ },
+ "ESU": {
+  "city": {
+   "en": "Essaouira",
+   "ru": "Эссуэйра",
+   "el": "Εσαουίρα"
+  },
+  "country": {
+   "en": "Morocco",
+   "ru": "Марокко",
+   "el": "Μαρόκο"
+  },
+  "mid": "/m/023j7z",
+  "cc": "MA",
+  "region": "africa"
  }
 }

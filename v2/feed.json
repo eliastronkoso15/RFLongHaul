@@ -1,15 +1,15 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-11-30T03:21:53.339Z",
+ "generatedAt": "2026-12-01T10:35:12.394Z",
  "source": "google-flights-rpc",
  "months": [
-  "2026-11",
   "2026-12",
   "2027-01",
   "2027-02",
   "2027-03",
   "2027-04",
-  "2027-05"
+  "2027-05",
+  "2027-06"
  ],
  "regions": [
   "asia",
@@ -19,6 +19,233 @@
   "oceania"
  ],
  "origins": {
+  "EVN": {
+   "hero": {
+    "rt": {
+     "type": "rt",
+     "dest": "CMN",
+     "city": {
+      "en": "Casablanca",
+      "ru": "Касабланка",
+      "el": "Καζαμπλάνκα"
+     },
+     "country": {
+      "en": "Morocco",
+      "ru": "Марокко",
+      "el": "Μαρόκο"
+     },
+     "cc": "MA",
+     "region": "africa",
+     "km": 4616,
+     "price": 462,
+     "currency": "EUR",
+     "out": "2026-12-03",
+     "back": "2026-12-09",
+     "nights": 6,
+     "airline": "Turkish Airlines",
+     "airlineCodes": [
+      "TK"
+     ],
+     "lowCost": false,
+     "via": "IST",
+     "stops": 1,
+     "outbound": {
+      "dep": "08:50",
+      "arr": "13:50",
+      "plusDays": 0,
+      "durationMin": 540,
+      "flights": [
+       "TK361",
+       "TK617"
+      ],
+      "layovers": [
+       {
+        "airport": "IST",
+        "minutes": 80
+       }
+      ]
+     },
+     "inbound": {
+      "dep": "15:45",
+      "arr": "05:20",
+      "plusDays": 1,
+      "durationMin": 575,
+      "flights": [
+       "TK618",
+       "TK360"
+      ],
+      "layovers": [
+       {
+        "airport": "IST",
+        "minutes": 155
+       }
+      ]
+     },
+     "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMDNqBRIDRVZOcgUSA0NNThoaEgoyMDI2LTEyLTA5agUSA0NNTnIFEgNFVk5CAQFIAZgBAQ&curr=EUR&gl=AM&hl=en",
+     "deal": null,
+     "checkedAt": "2026-12-01T09:44:59.390Z"
+    },
+    "ow": null
+   },
+   "list": true,
+   "rowCount": 697,
+   "currency": "EUR",
+   "link": {
+    "code": "EVN",
+    "cityName": null,
+    "gl": "AM",
+    "curr": "EUR"
+   }
+  },
+  "SKG": {
+   "hero": {
+    "rt": {
+     "type": "rt",
+     "dest": "JFK",
+     "city": {
+      "en": "New York",
+      "ru": "Нью-Йорк",
+      "el": "Νέα Υόρκη"
+     },
+     "country": {
+      "en": "United States",
+      "ru": "Соединенные Штаты",
+      "el": "Ηνωμένες Πολιτείες"
+     },
+     "cc": "US",
+     "region": "northAmerica",
+     "km": 7704,
+     "price": 788,
+     "currency": "EUR",
+     "out": "2027-02-20",
+     "back": "2027-03-01",
+     "nights": 9,
+     "airline": "Turkish Airlines",
+     "airlineCodes": [
+      "TK"
+     ],
+     "lowCost": false,
+     "via": "IST",
+     "stops": 1,
+     "outbound": {
+      "dep": "09:30",
+      "arr": "18:20",
+      "plusDays": 0,
+      "durationMin": 950,
+      "flights": [
+       "TK1882",
+       "TK1"
+      ],
+      "layovers": [
+       {
+        "airport": "IST",
+        "minutes": 200
+       }
+      ]
+     },
+     "inbound": {
+      "dep": "00:20",
+      "arr": "21:00",
+      "plusDays": 0,
+      "durationMin": 820,
+      "flights": [
+       "TK12",
+       "TK1893"
+      ],
+      "layovers": [
+       {
+        "airport": "IST",
+        "minutes": 150
+       }
+      ]
+     },
+     "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjBqBRIDU0tHcgUSA0pGSxoaEgoyMDI3LTAzLTAxagUSA0pGS3IFEgNTS0dCAQFIAZgBAQ&curr=EUR&gl=GR&hl=en",
+     "deal": null,
+     "checkedAt": "2026-12-01T09:45:55.351Z"
+    },
+    "ow": null
+   },
+   "list": true,
+   "rowCount": 661,
+   "currency": "EUR",
+   "link": {
+    "code": "SKG",
+    "cityName": null,
+    "gl": "GR",
+    "curr": "EUR"
+   }
+  },
+  "STN": {
+   "hero": {
+    "rt": {
+     "type": "rt",
+     "dest": "SID",
+     "city": {
+      "en": "Sal",
+      "ru": "Сал",
+      "el": "Σαλ"
+     },
+     "country": {
+      "en": "Cape Verde",
+      "ru": "Кабо-Верде",
+      "el": "Πράσινο Ακρωτήριο"
+     },
+     "cc": "CV",
+     "region": "africa",
+     "km": 4409,
+     "price": 139,
+     "currency": "GBP",
+     "out": "2026-12-07",
+     "back": "2026-12-16",
+     "nights": 9,
+     "airline": "easyJet",
+     "airlineCodes": [
+      "U2"
+     ],
+     "lowCost": false,
+     "via": null,
+     "stops": 0,
+     "outbound": {
+      "dep": "11:00",
+      "arr": "16:05",
+      "plusDays": 0,
+      "durationMin": 365,
+      "flights": [
+       "U28995"
+      ],
+      "layovers": []
+     },
+     "inbound": {
+      "dep": "16:55",
+      "arr": "23:55",
+      "plusDays": 0,
+      "durationMin": 360,
+      "flights": [
+       "U28996"
+      ],
+      "layovers": []
+     },
+     "url": "https://www.google.com/travel/flights?q=Flights%20from%20London%20to%20SID%20on%202026-12-07%20through%202026-12-16&curr=GBP&gl=GB&hl=en",
+     "deal": {
+      "kind": "low",
+      "amount": 21,
+      "usual": 160,
+      "samples": 20
+     },
+     "checkedAt": "2026-12-01T09:44:30.403Z"
+    },
+    "ow": null
+   },
+   "list": true,
+   "rowCount": 2010,
+   "currency": "GBP",
+   "link": {
+    "code": "STN",
+    "cityName": "London",
+    "gl": "GB",
+    "curr": "GBP"
+   }
+  },
   "ATH": {
    "hero": {
     "rt": {
@@ -95,319 +322,72 @@
     "cityName": null,
     "gl": "GR",
     "curr": "EUR"
-   }
-  },
-  "EVN": {
-   "hero": {
-    "rt": {
-     "type": "rt",
-     "dest": "RBA",
-     "city": {
-      "en": "Rabat",
-      "ru": "Рабат",
-      "el": "Ραμπάτ"
-     },
-     "country": {
-      "en": "Morocco",
-      "ru": "Марокко",
-      "el": "Μαρόκο"
-     },
-     "cc": "MA",
-     "region": "africa",
-     "km": 4534,
-     "price": 288,
-     "currency": "EUR",
-     "out": "2027-03-01",
-     "back": "2027-03-14",
-     "nights": 13,
-     "airline": "Air France",
-     "airlineCodes": [
-      "AF"
-     ],
-     "lowCost": false,
-     "via": "CDG",
-     "stops": 1,
-     "outbound": {
-      "dep": "09:05",
-      "arr": "14:50",
-      "plusDays": 0,
-      "durationMin": 585,
-      "flights": [
-       "AF1061",
-       "AF1458"
-      ],
-      "layovers": [
-       {
-        "airport": "CDG",
-        "minutes": 80
-       }
-      ]
-     },
-     "inbound": {
-      "dep": "05:00",
-      "arr": "20:15",
-      "plusDays": 0,
-      "durationMin": 675,
-      "flights": [
-       "AF1359",
-       "AF1060"
-      ],
-      "layovers": [
-       {
-        "airport": "CDG",
-        "minutes": 210
-       }
-      ]
-     },
-     "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDFqBRIDRVZOcgUSA1JCQRoaEgoyMDI3LTAzLTE0agUSA1JCQXIFEgNFVk5CAQFIAZgBAQ&curr=EUR&gl=AM&hl=en",
-     "deal": null,
-     "checkedAt": "2026-11-30T02:08:08.730Z"
-    },
-    "ow": null
    },
-   "list": true,
-   "rowCount": 372,
-   "currency": "EUR",
-   "link": {
-    "code": "EVN",
-    "cityName": null,
-    "gl": "AM",
-    "curr": "EUR"
-   }
-  },
-  "SKG": {
-   "hero": {
-    "rt": {
-     "type": "rt",
-     "dest": "JNB",
-     "city": {
-      "en": "Johannesburg",
-      "ru": "Йоханнесбург",
-      "el": "Γιοχάνεσμπουργκ"
-     },
-     "country": {
-      "en": "South Africa",
-      "ru": "Южно-Африканская Республика",
-      "el": "Νότια Αφρική"
-     },
-     "cc": "ZA",
-     "region": "africa",
-     "km": 7438,
-     "price": 670,
-     "currency": "EUR",
-     "out": "2027-02-01",
-     "back": "2027-02-07",
-     "nights": 6,
-     "airline": "Turkish Airlines",
-     "airlineCodes": [
-      "TK"
-     ],
-     "lowCost": false,
-     "via": "IST",
-     "stops": 1,
-     "outbound": {
-      "dep": "21:50",
-      "arr": "11:00",
-      "plusDays": 1,
-      "durationMin": 790,
-      "flights": [
-       "TK1894",
-       "TK38"
-      ],
-      "layovers": [
-       {
-        "airport": "IST",
-        "minutes": 110
-       }
-      ]
-     },
-     "inbound": {
-      "dep": "18:50",
-      "arr": "08:40",
-      "plusDays": 1,
-      "durationMin": 830,
-      "flights": [
-       "TK43",
-       "TK1881"
-      ],
-      "layovers": [
-       {
-        "airport": "IST",
-        "minutes": 140
-       }
-      ]
-     },
-     "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDFqBRIDU0tHcgUSA0pOQhoaEgoyMDI3LTAyLTA3agUSA0pOQnIFEgNTS0dCAQFIAZgBAQ&curr=EUR&gl=GR&hl=en",
-     "deal": null,
-     "checkedAt": "2026-11-30T02:09:59.469Z"
-    },
-    "ow": null
-   },
-   "list": true,
-   "rowCount": 530,
-   "currency": "EUR",
-   "link": {
-    "code": "SKG",
-    "cityName": null,
-    "gl": "GR",
-    "curr": "EUR"
-   }
-  },
-  "STN": {
-   "hero": {
-    "rt": {
-     "type": "rt",
-     "dest": "SID",
-     "city": {
-      "en": "Sal",
-      "ru": "Сал",
-      "el": "Σαλ"
-     },
-     "country": {
-      "en": "Cape Verde",
-      "ru": "Кабо-Верде",
-      "el": "Πράσινο Ακρωτήριο"
-     },
-     "cc": "CV",
-     "region": "africa",
-     "km": 4409,
-     "price": 147,
-     "currency": "GBP",
-     "out": "2026-12-03",
-     "back": "2026-12-17",
-     "nights": 14,
-     "airline": "TUI Airways",
-     "airlineCodes": [
-      "BY"
-     ],
-     "lowCost": true,
-     "via": null,
-     "stops": 0,
-     "outbound": {
-      "dep": "09:00",
-      "arr": "14:10",
-      "plusDays": 0,
-      "durationMin": 370,
-      "flights": [
-       "BY782"
-      ],
-      "layovers": []
-     },
-     "inbound": {
-      "dep": "15:20",
-      "arr": "22:05",
-      "plusDays": 0,
-      "durationMin": 345,
-      "flights": [
-       "BY783"
-      ],
-      "layovers": []
-     },
-     "url": "https://www.google.com/travel/flights?q=Flights%20from%20London%20to%20SID%20on%202026-12-03%20through%202026-12-17&curr=GBP&gl=GB&hl=en",
-     "deal": {
-      "kind": "low",
-      "amount": 13,
-      "usual": 160,
-      "samples": 20
-     },
-     "checkedAt": "2026-11-30T02:08:55.722Z"
-    },
-    "ow": null
-   },
-   "list": true,
-   "rowCount": 791,
-   "currency": "GBP",
-   "link": {
-    "code": "STN",
-    "cityName": "London",
-    "gl": "GB",
-    "curr": "GBP"
-   }
+   "carriedOver": true
   }
  },
  "stats": {
-  "ATH": {
-   "calls": 125,
-   "retries": 48,
-   "failedCalls": 25,
-   "exploreFailed": 19,
-   "overCap": 2705,
-   "verified": 1,
-   "verifyFailed": 6,
-   "verifyCached": 247,
-   "verifyLeft": 618,
+  "EVN": {
+   "calls": 623,
+   "retries": 10,
+   "failedCalls": 229,
+   "exploreFailed": 3,
+   "overCap": 3377,
+   "verified": 163,
+   "verifyFailed": 68,
+   "verifyCached": 117,
+   "verifyLeft": 61,
+   "verifyRetried": 154,
+   "verifyRetryOk": 25,
+   "verifyStopped": "6 instant failures in a row (Google refusing)",
+   "verifyCalls": {
+    "ok": 286,
+    "empty": 0,
+    "slow": 180,
+    "instant": 42,
+    "ms": 5899531
+   }
+  },
+  "SKG": {
+   "calls": 169,
+   "retries": 13,
+   "failedCalls": 31,
+   "exploreFailed": 5,
+   "overCap": 3383,
+   "verified": 16,
+   "verifyFailed": 23,
+   "verifyCached": 152,
+   "verifyLeft": 58,
    "verifyRetried": 0,
    "verifyRetryOk": 0,
    "verifyStopped": "6 instant failures in a row (Google refusing)",
    "verifyCalls": {
-    "ok": 2,
+    "ok": 32,
     "empty": 0,
-    "slow": 0,
-    "instant": 6,
-    "ms": 21138
-   }
-  },
-  "EVN": {
-   "calls": 432,
-   "retries": 63,
-   "failedCalls": 152,
-   "exploreFailed": 33,
-   "overCap": 2723,
-   "verified": 100,
-   "verifyFailed": 49,
-   "verifyCached": 85,
-   "verifyLeft": 0,
-   "verifyRetried": 67,
-   "verifyRetryOk": 18,
-   "verifyStopped": null,
-   "verifyCalls": {
-    "ok": 202,
-    "empty": 0,
-    "slow": 45,
-    "instant": 71,
-    "ms": 2317655
-   }
-  },
-  "SKG": {
-   "calls": 375,
-   "retries": 30,
-   "failedCalls": 54,
-   "exploreFailed": 10,
-   "overCap": 3433,
-   "verified": 109,
-   "verifyFailed": 13,
-   "verifyCached": 75,
-   "verifyLeft": 0,
-   "verifyRetried": 31,
-   "verifyRetryOk": 18,
-   "verifyStopped": null,
-   "verifyCalls": {
-    "ok": 214,
-    "empty": 0,
-    "slow": 13,
-    "instant": 31,
-    "ms": 1807564
+    "slow": 16,
+    "instant": 7,
+    "ms": 571686
    }
   },
   "STN": {
-   "calls": 1255,
-   "retries": 80,
-   "failedCalls": 321,
-   "exploreFailed": 61,
-   "overCap": 1325,
-   "verified": 429,
-   "verifyFailed": 82,
-   "verifyCached": 81,
-   "verifyLeft": 0,
-   "verifyRetried": 180,
-   "verifyRetryOk": 98,
-   "verifyStopped": null,
+   "calls": 338,
+   "retries": 20,
+   "failedCalls": 34,
+   "exploreFailed": 8,
+   "overCap": 2585,
+   "verified": 122,
+   "verifyFailed": 27,
+   "verifyCached": 336,
+   "verifyLeft": 983,
+   "verifyRetried": 0,
+   "verifyRetryOk": 0,
+   "verifyStopped": "6 instant failures in a row (Google refusing)",
    "verifyCalls": {
-    "ok": 876,
-    "empty": 2,
-    "slow": 17,
-    "instant": 243,
-    "ms": 8620866
+    "ok": 194,
+    "empty": 1,
+    "slow": 5,
+    "instant": 21,
+    "ms": 1543486
    }
   }
  }
