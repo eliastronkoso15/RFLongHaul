@@ -112,8 +112,10 @@ days of history and today's price is at most 92 % of the 30-day median.
 3. `validate.mjs` checks the result.
 4. The data goes to the `data` branch and is deployed to Pages.
 
-An origin whose job fails keeps its last published list. It goes stale by
-itself, and the site hides it after 48 h, while the other origins stay fresh.
+An origin whose job fails — or comes back near-empty (fewer than 20 rows, e.g.
+every Google call failed) — keeps its last published list while that list is at
+most 48 h old. It goes stale by itself, and the site hides it after 48 h, while
+the other origins stay fresh.
 Validation refuses to publish a broken result: each origin needs at least 20
 valid rows.
 
