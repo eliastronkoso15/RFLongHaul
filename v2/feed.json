@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-13T08:58:16.314Z",
+ "generatedAt": "2026-12-14T09:39:29.434Z",
  "source": "google-flights-rpc",
  "months": [
   "2026-12",
@@ -21,11 +21,74 @@
  "origins": {
   "ATH": {
    "hero": {
-    "rt": null,
+    "rt": {
+     "type": "rt",
+     "dest": "BJL",
+     "city": {
+      "en": "Banjul",
+      "ru": "Банжул",
+      "el": "Μπαντζούλ"
+     },
+     "country": {
+      "en": "Gambia",
+      "ru": "Гамбия",
+      "el": "Γκάμπια"
+     },
+     "cc": "GM",
+     "region": "africa",
+     "km": 4830,
+     "price": 411,
+     "currency": "EUR",
+     "out": "2027-05-20",
+     "back": "2027-06-02",
+     "nights": 13,
+     "airline": "Vueling",
+     "airlineCodes": [
+      "VY"
+     ],
+     "lowCost": false,
+     "via": "BCN",
+     "stops": 1,
+     "outbound": {
+      "dep": "10:50",
+      "arr": "18:45",
+      "plusDays": 0,
+      "durationMin": 655,
+      "flights": [
+       "VY1069",
+       "VY8560"
+      ],
+      "layovers": [
+       {
+        "airport": "BCN",
+        "minutes": 135
+       }
+      ]
+     },
+     "inbound": {
+      "dep": "19:45",
+      "arr": "10:10",
+      "plusDays": 1,
+      "durationMin": 685,
+      "flights": [
+       "VY8561",
+       "VY1068"
+      ],
+      "layovers": [
+       {
+        "airport": "BCN",
+        "minutes": 215
+       }
+      ]
+     },
+     "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMjBqBRIDQVRIcgUSA0JKTBoaEgoyMDI3LTA2LTAyagUSA0JKTHIFEgNBVEhCAQFIAZgBAQ&curr=EUR&gl=GR&hl=en",
+     "deal": null,
+     "checkedAt": "2026-12-14T09:11:04.597Z"
+    },
     "ow": null
    },
-   "list": false,
-   "rowCount": 0,
+   "list": true,
+   "rowCount": 1301,
    "currency": "EUR",
    "link": {
     "code": "ATH",
@@ -110,7 +173,8 @@
     "cityName": null,
     "gl": "AM",
     "curr": "EUR"
-   }
+   },
+   "carriedOver": true
   },
   "SKG": {
    "hero": {
@@ -176,12 +240,12 @@
      },
      "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDFqBRIDU0tHcgUSA0pOQhoaEgoyMDI3LTAyLTA3agUSA0pOQnIFEgNTS0dCAQFIAZgBAQ&curr=EUR&gl=GR&hl=en",
      "deal": null,
-     "checkedAt": "2026-12-13T08:44:52.327Z"
+     "checkedAt": "2026-12-14T09:12:11.327Z"
     },
     "ow": null
    },
    "list": true,
-   "rowCount": 546,
+   "rowCount": 544,
    "currency": "EUR",
    "link": {
     "code": "SKG",
@@ -192,11 +256,67 @@
   },
   "STN": {
    "hero": {
-    "rt": null,
+    "rt": {
+     "type": "rt",
+     "dest": "RMF",
+     "city": {
+      "en": "Marsa Alam",
+      "ru": "Марса-эль-Алам",
+      "el": "Μάρσα Αλάμ"
+     },
+     "country": {
+      "en": "Egypt",
+      "ru": "Египет",
+      "el": "Αίγυπτος"
+     },
+     "cc": "EG",
+     "region": "africa",
+     "km": 4170,
+     "price": 240,
+     "currency": "GBP",
+     "out": "2027-01-24",
+     "back": "2027-02-07",
+     "nights": 14,
+     "airline": "TUI Airways",
+     "airlineCodes": [
+      "BY"
+     ],
+     "lowCost": true,
+     "via": null,
+     "stops": 0,
+     "outbound": {
+      "dep": "13:25",
+      "arr": "20:55",
+      "plusDays": 0,
+      "durationMin": 330,
+      "flights": [
+       "BY364"
+      ],
+      "layovers": []
+     },
+     "inbound": {
+      "dep": "21:55",
+      "arr": "02:00",
+      "plusDays": 1,
+      "durationMin": 365,
+      "flights": [
+       "BY365"
+      ],
+      "layovers": []
+     },
+     "url": "https://www.google.com/travel/flights?q=Flights%20from%20London%20to%20RMF%20on%202027-01-24%20through%202027-02-07&curr=GBP&gl=GB&hl=en",
+     "deal": {
+      "kind": "low",
+      "amount": 55,
+      "usual": 295,
+      "samples": 13
+     },
+     "checkedAt": "2026-12-14T09:07:29.833Z"
+    },
     "ow": null
    },
-   "list": false,
-   "rowCount": 0,
+   "list": true,
+   "rowCount": 201,
    "currency": "GBP",
    "link": {
     "code": "STN",
@@ -208,71 +328,29 @@
  },
  "stats": {
   "ATH": {
-   "calls": 105,
-   "retries": 93,
-   "failedCalls": 105,
-   "exploreFailed": 105,
-   "overCap": 0,
-   "verified": 0,
-   "verifyFailed": 0,
-   "verifyCached": 0,
-   "verifyLeft": 0,
+   "calls": 739,
+   "retries": 33,
+   "failedCalls": 123,
+   "exploreFailed": 23,
+   "overCap": 2536,
+   "verified": 278,
+   "verifyFailed": 100,
+   "verifyCached": 476,
+   "verifyLeft": 13,
    "verifyRetried": 0,
    "verifyRetryOk": 0,
-   "verifyStopped": null,
+   "verifyStopped": "6 instant failures in a row (Google refusing)",
    "verifyCalls": {
-    "ok": 0,
+    "ok": 522,
     "empty": 0,
-    "slow": 0,
-    "instant": 0,
-    "ms": 0
+    "slow": 9,
+    "instant": 91,
+    "ms": 3296597
    }
   },
   "EVN": {
-   "calls": 378,
-   "retries": 6,
-   "failedCalls": 50,
-   "exploreFailed": 10,
-   "overCap": 3377,
-   "verified": 123,
-   "verifyFailed": 6,
-   "verifyCached": 289,
-   "verifyLeft": 0,
-   "verifyRetried": 31,
-   "verifyRetryOk": 25,
-   "verifyStopped": null,
-   "verifyCalls": {
-    "ok": 225,
-    "empty": 0,
-    "slow": 9,
-    "instant": 28,
-    "ms": 1446462
-   }
-  },
-  "SKG": {
-   "calls": 253,
-   "retries": 3,
-   "failedCalls": 31,
-   "exploreFailed": 13,
-   "overCap": 3348,
-   "verified": 61,
-   "verifyFailed": 3,
-   "verifyCached": 168,
-   "verifyLeft": 0,
-   "verifyRetried": 14,
-   "verifyRetryOk": 11,
-   "verifyStopped": null,
-   "verifyCalls": {
-    "ok": 120,
-    "empty": 0,
-    "slow": 5,
-    "instant": 12,
-    "ms": 760960
-   }
-  },
-  "STN": {
    "calls": 105,
-   "retries": 93,
+   "retries": 102,
    "failedCalls": 105,
    "exploreFailed": 105,
    "overCap": 0,
@@ -289,6 +367,48 @@
     "slow": 0,
     "instant": 0,
     "ms": 0
+   }
+  },
+  "SKG": {
+   "calls": 187,
+   "retries": 21,
+   "failedCalls": 29,
+   "exploreFailed": 19,
+   "overCap": 3158,
+   "verified": 30,
+   "verifyFailed": 1,
+   "verifyCached": 205,
+   "verifyLeft": 0,
+   "verifyRetried": 7,
+   "verifyRetryOk": 6,
+   "verifyStopped": null,
+   "verifyCalls": {
+    "ok": 63,
+    "empty": 0,
+    "slow": 3,
+    "instant": 5,
+    "ms": 523957
+   }
+  },
+  "STN": {
+   "calls": 328,
+   "retries": 91,
+   "failedCalls": 128,
+   "exploreFailed": 93,
+   "overCap": 387,
+   "verified": 94,
+   "verifyFailed": 12,
+   "verifyCached": 48,
+   "verifyLeft": 0,
+   "verifyRetried": 22,
+   "verifyRetryOk": 10,
+   "verifyStopped": null,
+   "verifyCalls": {
+    "ok": 177,
+    "empty": 0,
+    "slow": 2,
+    "instant": 32,
+    "ms": 1509054
    }
   }
  }
