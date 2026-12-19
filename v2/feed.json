@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-19T00:00:49.877Z",
+ "generatedAt": "2026-12-19T23:09:23.281Z",
  "source": "google-flights-rpc",
  "months": [
   "2026-12",
@@ -21,75 +21,11 @@
  "origins": {
   "ATH": {
    "hero": {
-    "rt": {
-     "type": "rt",
-     "dest": "JNB",
-     "city": {
-      "en": "Johannesburg",
-      "ru": "Йоханнесбург",
-      "el": "Γιοχάνεσμπουργκ"
-     },
-     "country": {
-      "en": "South Africa",
-      "ru": "Южно-Африканская Республика",
-      "el": "Νότια Αφρική"
-     },
-     "cc": "ZA",
-     "region": "africa",
-     "km": 7145,
-     "price": 501,
-     "currency": "EUR",
-     "out": "2027-03-05",
-     "back": "2027-03-18",
-     "nights": 13,
-     "airline": "KLM",
-     "airlineCodes": [
-      "KL",
-      "AF"
-     ],
-     "lowCost": false,
-     "via": "AMS",
-     "stops": 1,
-     "outbound": {
-      "dep": "06:10",
-      "arr": "22:00",
-      "plusDays": 0,
-      "durationMin": 950,
-      "flights": [
-       "KL1952",
-       "KL591"
-      ],
-      "layovers": [
-       {
-        "airport": "AMS",
-        "minutes": 90
-       }
-      ]
-     },
-     "inbound": {
-      "dep": "19:40",
-      "arr": "13:40",
-      "plusDays": 1,
-      "durationMin": 1080,
-      "flights": [
-       "AF995",
-       "AF1532"
-      ],
-      "layovers": [
-       {
-        "airport": "CDG",
-        "minutes": 205
-       }
-      ]
-     },
-     "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDVqBRIDQVRIcgUSA0pOQhoaEgoyMDI3LTAzLTE4agUSA0pOQnIFEgNBVEhCAQFIAZgBAQ&curr=EUR&gl=GR&hl=en",
-     "deal": null,
-     "checkedAt": "2026-12-18T23:50:54.863Z"
-    },
+    "rt": null,
     "ow": null
    },
    "list": true,
-   "rowCount": 148,
+   "rowCount": 72,
    "currency": "EUR",
    "link": {
     "code": "ATH",
@@ -104,7 +40,7 @@
     "ow": null
    },
    "list": true,
-   "rowCount": 45,
+   "rowCount": 54,
    "currency": "EUR",
    "link": {
     "code": "EVN",
@@ -115,82 +51,18 @@
   },
   "SKG": {
    "hero": {
-    "rt": {
-     "type": "rt",
-     "dest": "PVG",
-     "city": {
-      "en": "Shanghai",
-      "ru": "Шанхай",
-      "el": "Σαγκάη"
-     },
-     "country": {
-      "en": "China",
-      "ru": "Китай",
-      "el": "Κίνα"
-     },
-     "cc": "CN",
-     "region": "asia",
-     "km": 8459,
-     "price": 769,
-     "currency": "EUR",
-     "out": "2027-06-03",
-     "back": "2027-06-16",
-     "nights": 13,
-     "airline": "Turkish Airlines",
-     "airlineCodes": [
-      "TK"
-     ],
-     "lowCost": false,
-     "via": "IST",
-     "stops": 1,
-     "outbound": {
-      "dep": "09:40",
-      "arr": "06:15",
-      "plusDays": 1,
-      "durationMin": 935,
-      "flights": [
-       "TK1882",
-       "TK280"
-      ],
-      "layovers": [
-       {
-        "airport": "IST",
-        "minutes": 255
-       }
-      ]
-     },
-     "inbound": {
-      "dep": "07:45",
-      "arr": "20:30",
-      "plusDays": 0,
-      "durationMin": 1065,
-      "flights": [
-       "TK281",
-       "TK1893"
-      ],
-      "layovers": [
-       {
-        "airport": "IST",
-        "minutes": 260
-       }
-      ]
-     },
-     "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDYtMDNqBRIDU0tHcgUSA1BWRxoaEgoyMDI3LTA2LTE2agUSA1BWR3IFEgNTS0dCAQFIAZgBAQ&curr=EUR&gl=GR&hl=en",
-     "deal": null,
-     "checkedAt": "2026-12-17T23:46:00.338Z"
-    },
+    "rt": null,
     "ow": null
    },
    "list": true,
-   "rowCount": 44,
+   "rowCount": 43,
    "currency": "EUR",
    "link": {
     "code": "SKG",
     "cityName": null,
     "gl": "GR",
     "curr": "EUR"
-   },
-   "carriedOver": true
+   }
   },
   "STN": {
    "hero": {
@@ -198,7 +70,7 @@
     "ow": null
    },
    "list": true,
-   "rowCount": 152,
+   "rowCount": 70,
    "currency": "GBP",
    "link": {
     "code": "STN",
@@ -210,15 +82,15 @@
  },
  "stats": {
   "ATH": {
-   "calls": 124,
-   "retries": 100,
-   "failedCalls": 110,
-   "exploreFailed": 95,
-   "overCap": 321,
-   "verified": 1,
-   "verifyFailed": 10,
-   "verifyCached": 32,
-   "verifyLeft": 51,
+   "calls": 125,
+   "retries": 95,
+   "failedCalls": 120,
+   "exploreFailed": 102,
+   "overCap": 64,
+   "verified": 0,
+   "verifyFailed": 12,
+   "verifyCached": 2,
+   "verifyLeft": 28,
    "verifyRetried": 0,
    "verifyRetryOk": 0,
    "verifyStopped": "6 instant failures in a row (Google refusing)",
@@ -226,62 +98,20 @@
     "ok": 1,
     "empty": 0,
     "slow": 0,
-    "instant": 10,
-    "ms": 14645
+    "instant": 12,
+    "ms": 24001
    }
   },
   "EVN": {
-   "calls": 122,
-   "retries": 95,
-   "failedCalls": 108,
-   "exploreFailed": 96,
-   "overCap": 284,
-   "verified": 1,
-   "verifyFailed": 6,
-   "verifyCached": 9,
-   "verifyLeft": 17,
-   "verifyRetried": 0,
-   "verifyRetryOk": 0,
-   "verifyStopped": "6 instant failures in a row (Google refusing)",
-   "verifyCalls": {
-    "ok": 2,
-    "empty": 0,
-    "slow": 0,
-    "instant": 6,
-    "ms": 18569
-   }
-  },
-  "SKG": {
-   "calls": 105,
-   "retries": 102,
-   "failedCalls": 105,
-   "exploreFailed": 105,
-   "overCap": 0,
-   "verified": 0,
-   "verifyFailed": 0,
-   "verifyCached": 0,
-   "verifyLeft": 0,
-   "verifyRetried": 0,
-   "verifyRetryOk": 0,
-   "verifyStopped": null,
-   "verifyCalls": {
-    "ok": 0,
-    "empty": 0,
-    "slow": 0,
-    "instant": 0,
-    "ms": 0
-   }
-  },
-  "STN": {
-   "calls": 121,
-   "retries": 98,
-   "failedCalls": 109,
-   "exploreFailed": 96,
-   "overCap": 319,
+   "calls": 118,
+   "retries": 96,
+   "failedCalls": 107,
+   "exploreFailed": 94,
+   "overCap": 356,
    "verified": 0,
    "verifyFailed": 7,
-   "verifyCached": 10,
-   "verifyLeft": 89,
+   "verifyCached": 9,
+   "verifyLeft": 23,
    "verifyRetried": 0,
    "verifyRetryOk": 0,
    "verifyStopped": "6 instant failures in a row (Google refusing)",
@@ -290,7 +120,49 @@
     "empty": 0,
     "slow": 0,
     "instant": 7,
-    "ms": 8149
+    "ms": 8027
+   }
+  },
+  "SKG": {
+   "calls": 118,
+   "retries": 94,
+   "failedCalls": 109,
+   "exploreFailed": 96,
+   "overCap": 346,
+   "verified": 0,
+   "verifyFailed": 7,
+   "verifyCached": 11,
+   "verifyLeft": 1,
+   "verifyRetried": 0,
+   "verifyRetryOk": 0,
+   "verifyStopped": "6 instant failures in a row (Google refusing)",
+   "verifyCalls": {
+    "ok": 0,
+    "empty": 0,
+    "slow": 0,
+    "instant": 7,
+    "ms": 7965
+   }
+  },
+  "STN": {
+   "calls": 124,
+   "retries": 94,
+   "failedCalls": 113,
+   "exploreFailed": 96,
+   "overCap": 377,
+   "verified": 0,
+   "verifyFailed": 11,
+   "verifyCached": 11,
+   "verifyLeft": 40,
+   "verifyRetried": 0,
+   "verifyRetryOk": 0,
+   "verifyStopped": "6 instant failures in a row (Google refusing)",
+   "verifyCalls": {
+    "ok": 2,
+    "empty": 0,
+    "slow": 0,
+    "instant": 11,
+    "ms": 45932
    }
   }
  }
