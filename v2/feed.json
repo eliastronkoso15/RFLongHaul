@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-19T23:09:23.281Z",
+ "generatedAt": "2026-12-20T23:40:23.995Z",
  "source": "google-flights-rpc",
  "months": [
   "2026-12",
@@ -25,7 +25,7 @@
     "ow": null
    },
    "list": true,
-   "rowCount": 72,
+   "rowCount": 47,
    "currency": "EUR",
    "link": {
     "code": "ATH",
@@ -40,7 +40,7 @@
     "ow": null
    },
    "list": true,
-   "rowCount": 54,
+   "rowCount": 37,
    "currency": "EUR",
    "link": {
     "code": "EVN",
@@ -62,7 +62,8 @@
     "cityName": null,
     "gl": "GR",
     "curr": "EUR"
-   }
+   },
+   "carriedOver": true
   },
   "STN": {
    "hero": {
@@ -77,20 +78,42 @@
     "cityName": "London",
     "gl": "GB",
     "curr": "GBP"
-   }
+   },
+   "carriedOver": true
   }
  },
  "stats": {
   "ATH": {
-   "calls": 125,
-   "retries": 95,
-   "failedCalls": 120,
-   "exploreFailed": 102,
-   "overCap": 64,
+   "calls": 118,
+   "retries": 102,
+   "failedCalls": 116,
+   "exploreFailed": 103,
+   "overCap": 52,
    "verified": 0,
-   "verifyFailed": 12,
-   "verifyCached": 2,
-   "verifyLeft": 28,
+   "verifyFailed": 7,
+   "verifyCached": 6,
+   "verifyLeft": 11,
+   "verifyRetried": 0,
+   "verifyRetryOk": 0,
+   "verifyStopped": "6 instant failures in a row (Google refusing)",
+   "verifyCalls": {
+    "ok": 0,
+    "empty": 0,
+    "slow": 0,
+    "instant": 7,
+    "ms": 8075
+   }
+  },
+  "EVN": {
+   "calls": 123,
+   "retries": 100,
+   "failedCalls": 119,
+   "exploreFailed": 102,
+   "overCap": 76,
+   "verified": 0,
+   "verifyFailed": 11,
+   "verifyCached": 3,
+   "verifyLeft": 11,
    "verifyRetried": 0,
    "verifyRetryOk": 0,
    "verifyStopped": "6 instant failures in a row (Google refusing)",
@@ -98,71 +121,50 @@
     "ok": 1,
     "empty": 0,
     "slow": 0,
-    "instant": 12,
-    "ms": 24001
-   }
-  },
-  "EVN": {
-   "calls": 118,
-   "retries": 96,
-   "failedCalls": 107,
-   "exploreFailed": 94,
-   "overCap": 356,
-   "verified": 0,
-   "verifyFailed": 7,
-   "verifyCached": 9,
-   "verifyLeft": 23,
-   "verifyRetried": 0,
-   "verifyRetryOk": 0,
-   "verifyStopped": "6 instant failures in a row (Google refusing)",
-   "verifyCalls": {
-    "ok": 0,
-    "empty": 0,
-    "slow": 0,
-    "instant": 7,
-    "ms": 8027
+    "instant": 11,
+    "ms": 18380
    }
   },
   "SKG": {
-   "calls": 118,
-   "retries": 94,
-   "failedCalls": 109,
-   "exploreFailed": 96,
-   "overCap": 346,
+   "calls": 105,
+   "retries": 98,
+   "failedCalls": 103,
+   "exploreFailed": 103,
+   "overCap": 70,
    "verified": 0,
-   "verifyFailed": 7,
-   "verifyCached": 11,
-   "verifyLeft": 1,
+   "verifyFailed": 0,
+   "verifyCached": 0,
+   "verifyLeft": 0,
    "verifyRetried": 0,
    "verifyRetryOk": 0,
-   "verifyStopped": "6 instant failures in a row (Google refusing)",
+   "verifyStopped": null,
    "verifyCalls": {
     "ok": 0,
     "empty": 0,
     "slow": 0,
-    "instant": 7,
-    "ms": 7965
+    "instant": 0,
+    "ms": 0
    }
   },
   "STN": {
-   "calls": 124,
-   "retries": 94,
-   "failedCalls": 113,
-   "exploreFailed": 96,
-   "overCap": 377,
+   "calls": 111,
+   "retries": 97,
+   "failedCalls": 110,
+   "exploreFailed": 104,
+   "overCap": 43,
    "verified": 0,
-   "verifyFailed": 11,
-   "verifyCached": 11,
-   "verifyLeft": 40,
-   "verifyRetried": 0,
+   "verifyFailed": 3,
+   "verifyCached": 1,
+   "verifyLeft": 0,
+   "verifyRetried": 3,
    "verifyRetryOk": 0,
-   "verifyStopped": "6 instant failures in a row (Google refusing)",
+   "verifyStopped": null,
    "verifyCalls": {
-    "ok": 2,
+    "ok": 0,
     "empty": 0,
     "slow": 0,
-    "instant": 11,
-    "ms": 45932
+    "instant": 6,
+    "ms": 3553
    }
   }
  }
