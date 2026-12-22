@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-20T23:40:23.995Z",
+ "generatedAt": "2026-12-22T02:17:34.963Z",
  "source": "google-flights-rpc",
  "months": [
   "2026-12",
@@ -32,7 +32,8 @@
     "cityName": null,
     "gl": "GR",
     "curr": "EUR"
-   }
+   },
+   "carriedOver": true
   },
   "EVN": {
    "hero": {
@@ -40,7 +41,7 @@
     "ow": null
    },
    "list": true,
-   "rowCount": 37,
+   "rowCount": 26,
    "currency": "EUR",
    "link": {
     "code": "EVN",
@@ -51,86 +52,105 @@
   },
   "SKG": {
    "hero": {
-    "rt": null,
+    "rt": {
+     "type": "rt",
+     "dest": "BOS",
+     "city": {
+      "en": "Boston",
+      "ru": "Бостон",
+      "el": "Βοστώνη"
+     },
+     "country": {
+      "en": "United States",
+      "ru": "Соединенные Штаты",
+      "el": "Ηνωμένες Πολιτείες"
+     },
+     "cc": "US",
+     "region": "northAmerica",
+     "km": 7398,
+     "price": 810,
+     "currency": "EUR",
+     "out": "2027-04-02",
+     "back": "2027-04-18",
+     "nights": 16,
+     "airline": "SWISS",
+     "airlineCodes": [
+      "LX"
+     ],
+     "lowCost": false,
+     "via": "ZRH",
+     "stops": 1,
+     "outbound": {
+      "dep": "13:20",
+      "arr": "19:55",
+      "plusDays": 0,
+      "durationMin": 815,
+      "flights": [
+       "LX1853",
+       "LX52"
+      ],
+      "layovers": [
+       {
+        "airport": "ZRH",
+        "minutes": 170
+       }
+      ]
+     },
+     "inbound": {
+      "dep": "17:05",
+      "arr": "12:30",
+      "plusDays": 1,
+      "durationMin": 745,
+      "flights": [
+       "LX55",
+       "LX1852"
+      ],
+      "layovers": [
+       {
+        "airport": "ZRH",
+        "minutes": 175
+       }
+      ]
+     },
+     "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDQtMDJqBRIDU0tHcgUSA0JPUxoaEgoyMDI3LTA0LTE4agUSA0JPU3IFEgNTS0dCAQFIAZgBAQ&curr=EUR&gl=GR&hl=en",
+     "deal": null,
+     "checkedAt": "2026-12-22T02:16:54.004Z"
+    },
     "ow": null
    },
-   "list": true,
-   "rowCount": 43,
+   "list": false,
+   "rowCount": 16,
    "currency": "EUR",
    "link": {
     "code": "SKG",
     "cityName": null,
     "gl": "GR",
     "curr": "EUR"
-   },
-   "carriedOver": true
+   }
   },
   "STN": {
    "hero": {
     "rt": null,
     "ow": null
    },
-   "list": true,
-   "rowCount": 70,
+   "list": false,
+   "rowCount": 0,
    "currency": "GBP",
    "link": {
     "code": "STN",
     "cityName": "London",
     "gl": "GB",
     "curr": "GBP"
-   },
-   "carriedOver": true
+   }
   }
  },
  "stats": {
   "ATH": {
-   "calls": 118,
-   "retries": 102,
-   "failedCalls": 116,
-   "exploreFailed": 103,
-   "overCap": 52,
-   "verified": 0,
-   "verifyFailed": 7,
-   "verifyCached": 6,
-   "verifyLeft": 11,
-   "verifyRetried": 0,
-   "verifyRetryOk": 0,
-   "verifyStopped": "6 instant failures in a row (Google refusing)",
-   "verifyCalls": {
-    "ok": 0,
-    "empty": 0,
-    "slow": 0,
-    "instant": 7,
-    "ms": 8075
-   }
-  },
-  "EVN": {
-   "calls": 123,
-   "retries": 100,
-   "failedCalls": 119,
-   "exploreFailed": 102,
-   "overCap": 76,
-   "verified": 0,
-   "verifyFailed": 11,
-   "verifyCached": 3,
-   "verifyLeft": 11,
-   "verifyRetried": 0,
-   "verifyRetryOk": 0,
-   "verifyStopped": "6 instant failures in a row (Google refusing)",
-   "verifyCalls": {
-    "ok": 1,
-    "empty": 0,
-    "slow": 0,
-    "instant": 11,
-    "ms": 18380
-   }
-  },
-  "SKG": {
    "calls": 105,
-   "retries": 98,
-   "failedCalls": 103,
-   "exploreFailed": 103,
-   "overCap": 70,
+   "retries": 97,
+   "failedCalls": 105,
+   "exploreFailed": 105,
+   "overCap": 0,
    "verified": 0,
    "verifyFailed": 0,
    "verifyCached": 0,
@@ -146,25 +166,67 @@
     "ms": 0
    }
   },
-  "STN": {
-   "calls": 111,
-   "retries": 97,
-   "failedCalls": 110,
-   "exploreFailed": 104,
-   "overCap": 43,
+  "EVN": {
+   "calls": 120,
+   "retries": 99,
+   "failedCalls": 114,
+   "exploreFailed": 103,
+   "overCap": 73,
+   "verified": 1,
+   "verifyFailed": 6,
+   "verifyCached": 0,
+   "verifyLeft": 5,
+   "verifyRetried": 0,
+   "verifyRetryOk": 0,
+   "verifyStopped": "6 instant failures in a row (Google refusing)",
+   "verifyCalls": {
+    "ok": 2,
+    "empty": 0,
+    "slow": 0,
+    "instant": 6,
+    "ms": 25101
+   }
+  },
+  "SKG": {
+   "calls": 127,
+   "retries": 98,
+   "failedCalls": 119,
+   "exploreFailed": 101,
+   "overCap": 160,
    "verified": 0,
-   "verifyFailed": 3,
-   "verifyCached": 1,
+   "verifyFailed": 5,
+   "verifyCached": 0,
+   "verifyLeft": 3,
+   "verifyRetried": 8,
+   "verifyRetryOk": 0,
+   "verifyStopped": "6 instant failures in a row (Google refusing)",
+   "verifyCalls": {
+    "ok": 2,
+    "empty": 0,
+    "slow": 0,
+    "instant": 13,
+    "ms": 21661
+   }
+  },
+  "STN": {
+   "calls": 105,
+   "retries": 94,
+   "failedCalls": 105,
+   "exploreFailed": 105,
+   "overCap": 0,
+   "verified": 0,
+   "verifyFailed": 0,
+   "verifyCached": 0,
    "verifyLeft": 0,
-   "verifyRetried": 3,
+   "verifyRetried": 0,
    "verifyRetryOk": 0,
    "verifyStopped": null,
    "verifyCalls": {
     "ok": 0,
     "empty": 0,
     "slow": 0,
-    "instant": 6,
-    "ms": 3553
+    "instant": 0,
+    "ms": 0
    }
   }
  }
