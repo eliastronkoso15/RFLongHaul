@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T23:51:24.204Z",
+ "generatedAt": "2026-12-27T23:59:13.698Z",
  "source": "google-flights-rpc",
  "months": [
   "2026-12",
@@ -23,72 +23,72 @@
    "hero": {
     "rt": {
      "type": "rt",
-     "dest": "JNB",
+     "dest": "DEL",
      "city": {
-      "en": "Johannesburg",
-      "ru": "Йоханнесбург",
-      "el": "Γιοχάνεσμπουργκ"
+      "en": "New Delhi",
+      "ru": "Нью-Дели",
+      "el": "Νέο Δελχί"
      },
      "country": {
-      "en": "South Africa",
-      "ru": "Южно-Африканская Республика",
-      "el": "Νότια Αφρική"
+      "en": "India",
+      "ru": "Индия",
+      "el": "Ινδία"
      },
-     "cc": "ZA",
-     "region": "africa",
-     "km": 7145,
-     "price": 501,
+     "cc": "IN",
+     "region": "asia",
+     "km": 4991,
+     "price": 450,
      "currency": "EUR",
-     "out": "2027-01-16",
-     "back": "2027-01-22",
-     "nights": 6,
-     "airline": "KLM",
+     "out": "2027-05-02",
+     "back": "2027-05-16",
+     "nights": 14,
+     "airline": "Gulf Air",
      "airlineCodes": [
-      "KL"
+      "GF"
      ],
      "lowCost": false,
-     "via": "AMS",
+     "via": "BAH",
      "stops": 1,
      "outbound": {
-      "dep": "06:10",
-      "arr": "22:00",
-      "plusDays": 0,
-      "durationMin": 950,
+      "dep": "15:20",
+      "arr": "04:05",
+      "plusDays": 1,
+      "durationMin": 615,
       "flights": [
-       "KL1952",
-       "KL591"
+       "GF42",
+       "GF130"
       ],
       "layovers": [
        {
-        "airport": "AMS",
-        "minutes": 90
+        "airport": "BAH",
+        "minutes": 105
        }
       ]
      },
      "inbound": {
-      "dep": "23:55",
-      "arr": "16:30",
+      "dep": "21:50",
+      "arr": "05:45",
       "plusDays": 1,
-      "durationMin": 995,
+      "durationMin": 625,
       "flights": [
-       "KL592",
-       "KL1955"
+       "GF135",
+       "GF47"
       ],
       "layovers": [
        {
-        "airport": "AMS",
-        "minutes": 130
+        "airport": "BAH",
+        "minutes": 90
        }
       ]
      },
-     "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTZqBRIDQVRIcgUSA0pOQhoaEgoyMDI3LTAxLTIyagUSA0pOQnIFEgNBVEhCAQFIAZgBAQ&curr=EUR&gl=GR&hl=en",
+     "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDJqBRIDQVRIcgUSA0RFTBoaEgoyMDI3LTA1LTE2agUSA0RFTHIFEgNBVEhCAQFIAZgBAQ&curr=EUR&gl=GR&hl=en",
      "deal": null,
-     "checkedAt": "2026-12-26T23:48:17.428Z"
+     "checkedAt": "2026-12-27T23:58:42.001Z"
     },
     "ow": null
    },
    "list": true,
-   "rowCount": 198,
+   "rowCount": 48,
    "currency": "EUR",
    "link": {
     "code": "ATH",
@@ -173,7 +173,8 @@
     "cityName": null,
     "gl": "AM",
     "curr": "EUR"
-   }
+   },
+   "carriedOver": true
   },
   "SKG": {
    "hero": {
@@ -181,7 +182,7 @@
     "ow": null
    },
    "list": false,
-   "rowCount": 0,
+   "rowCount": 1,
    "currency": "EUR",
    "link": {
     "code": "SKG",
@@ -192,74 +193,11 @@
   },
   "STN": {
    "hero": {
-    "rt": {
-     "type": "rt",
-     "dest": "SHJ",
-     "city": {
-      "en": "Dubai",
-      "ru": "Дубай",
-      "el": "Ντουμπάι"
-     },
-     "country": {
-      "en": "United Arab Emirates",
-      "ru": "ОАЭ",
-      "el": "Ηνωμένα Αραβικά Εμιράτα"
-     },
-     "cc": "AE",
-     "region": "asia",
-     "km": 5457,
-     "price": 306,
-     "currency": "GBP",
-     "out": "2027-03-18",
-     "back": "2027-03-24",
-     "nights": 6,
-     "airline": "Pegasus",
-     "airlineCodes": [
-      "PC"
-     ],
-     "lowCost": true,
-     "via": "SAW",
-     "stops": 1,
-     "outbound": {
-      "dep": "15:40",
-      "arr": "06:00",
-      "plusDays": 1,
-      "durationMin": 620,
-      "flights": [
-       "PC1166",
-       "PC748"
-      ],
-      "layovers": [
-       {
-        "airport": "SAW",
-        "minutes": 140
-       }
-      ]
-     },
-     "inbound": {
-      "dep": "05:20",
-      "arr": "12:10",
-      "plusDays": 0,
-      "durationMin": 650,
-      "flights": [
-       "PC747",
-       "PC1161"
-      ],
-      "layovers": [
-       {
-        "airport": "SAW",
-        "minutes": 110
-       }
-      ]
-     },
-     "url": "https://www.google.com/travel/flights?q=Flights%20from%20London%20to%20SHJ%20on%202027-03-18%20through%202027-03-24&curr=GBP&gl=GB&hl=en",
-     "deal": null,
-     "checkedAt": "2026-12-26T23:48:02.226Z"
-    },
+    "rt": null,
     "ow": null
    },
    "list": true,
-   "rowCount": 208,
+   "rowCount": 81,
    "currency": "GBP",
    "link": {
     "code": "STN",
@@ -271,50 +209,29 @@
  },
  "stats": {
   "ATH": {
-   "calls": 122,
-   "retries": 92,
-   "failedCalls": 100,
-   "exploreFailed": 89,
-   "overCap": 566,
+   "calls": 121,
+   "retries": 99,
+   "failedCalls": 112,
+   "exploreFailed": 101,
+   "overCap": 152,
    "verified": 0,
    "verifyFailed": 7,
-   "verifyCached": 3,
-   "verifyLeft": 102,
+   "verifyCached": 0,
+   "verifyLeft": 24,
    "verifyRetried": 0,
    "verifyRetryOk": 0,
    "verifyStopped": "6 instant failures in a row (Google refusing)",
    "verifyCalls": {
-    "ok": 1,
+    "ok": 0,
     "empty": 0,
     "slow": 0,
     "instant": 7,
-    "ms": 24925
+    "ms": 7920
    }
   },
   "EVN": {
-   "calls": 161,
-   "retries": 96,
-   "failedCalls": 118,
-   "exploreFailed": 94,
-   "overCap": 355,
-   "verified": 8,
-   "verifyFailed": 22,
-   "verifyCached": 0,
-   "verifyLeft": 32,
-   "verifyRetried": 0,
-   "verifyRetryOk": 0,
-   "verifyStopped": "6 instant failures in a row (Google refusing)",
-   "verifyCalls": {
-    "ok": 23,
-    "empty": 0,
-    "slow": 0,
-    "instant": 22,
-    "ms": 137417
-   }
-  },
-  "SKG": {
    "calls": 105,
-   "retries": 98,
+   "retries": 93,
    "failedCalls": 105,
    "exploreFailed": 105,
    "overCap": 0,
@@ -333,25 +250,46 @@
     "ms": 0
    }
   },
-  "STN": {
-   "calls": 156,
-   "retries": 83,
-   "failedCalls": 116,
-   "exploreFailed": 95,
-   "overCap": 288,
-   "verified": 5,
-   "verifyFailed": 20,
+  "SKG": {
+   "calls": 105,
+   "retries": 89,
+   "failedCalls": 103,
+   "exploreFailed": 103,
+   "overCap": 84,
+   "verified": 0,
+   "verifyFailed": 0,
    "verifyCached": 0,
-   "verifyLeft": 125,
+   "verifyLeft": 0,
+   "verifyRetried": 0,
+   "verifyRetryOk": 0,
+   "verifyStopped": null,
+   "verifyCalls": {
+    "ok": 0,
+    "empty": 0,
+    "slow": 0,
+    "instant": 0,
+    "ms": 0
+   }
+  },
+  "STN": {
+   "calls": 119,
+   "retries": 99,
+   "failedCalls": 114,
+   "exploreFailed": 101,
+   "overCap": 88,
+   "verified": 0,
+   "verifyFailed": 7,
+   "verifyCached": 0,
+   "verifyLeft": 54,
    "verifyRetried": 0,
    "verifyRetryOk": 0,
    "verifyStopped": "6 instant failures in a row (Google refusing)",
    "verifyCalls": {
-    "ok": 20,
-    "empty": 2,
+    "ok": 0,
+    "empty": 0,
     "slow": 0,
-    "instant": 18,
-    "ms": 240795
+    "instant": 7,
+    "ms": 8113
    }
   }
  }
