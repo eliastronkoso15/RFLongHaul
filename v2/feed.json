@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-27T23:59:13.698Z",
+ "generatedAt": "2026-12-29T03:04:33.963Z",
  "source": "google-flights-rpc",
  "months": [
   "2026-12",
@@ -95,86 +95,23 @@
     "cityName": null,
     "gl": "GR",
     "curr": "EUR"
-   }
+   },
+   "carriedOver": true
   },
   "EVN": {
    "hero": {
-    "rt": {
-     "type": "rt",
-     "dest": "BOS",
-     "city": {
-      "en": "Boston",
-      "ru": "Бостон",
-      "el": "Βοστώνη"
-     },
-     "country": {
-      "en": "United States",
-      "ru": "Соединенные Штаты",
-      "el": "Ηνωμένες Πολιτείες"
-     },
-     "cc": "US",
-     "region": "northAmerica",
-     "km": 8779,
-     "price": 630,
-     "currency": "EUR",
-     "out": "2027-02-06",
-     "back": "2027-02-15",
-     "nights": 9,
-     "airline": "Air France",
-     "airlineCodes": [
-      "AF"
-     ],
-     "lowCost": false,
-     "via": "CDG",
-     "stops": 1,
-     "outbound": {
-      "dep": "09:05",
-      "arr": "16:35",
-      "plusDays": 0,
-      "durationMin": 990,
-      "flights": [
-       "AF1061",
-       "AF60"
-      ],
-      "layovers": [
-       {
-        "airport": "CDG",
-        "minutes": 175
-       }
-      ]
-     },
-     "inbound": {
-      "dep": "18:20",
-      "arr": "20:15",
-      "plusDays": 1,
-      "durationMin": 1015,
-      "flights": [
-       "AF61",
-       "AF1060"
-      ],
-      "layovers": [
-       {
-        "airport": "CDG",
-        "minutes": 330
-       }
-      ]
-     },
-     "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDZqBRIDRVZOcgUSA0JPUxoaEgoyMDI3LTAyLTE1agUSA0JPU3IFEgNFVk5CAQFIAZgBAQ&curr=EUR&gl=AM&hl=en",
-     "deal": null,
-     "checkedAt": "2026-12-26T23:49:10.547Z"
-    },
+    "rt": null,
     "ow": null
    },
-   "list": true,
-   "rowCount": 91,
+   "list": false,
+   "rowCount": 0,
    "currency": "EUR",
    "link": {
     "code": "EVN",
     "cityName": null,
     "gl": "AM",
     "curr": "EUR"
-   },
-   "carriedOver": true
+   }
   },
   "SKG": {
    "hero": {
@@ -182,7 +119,7 @@
     "ow": null
    },
    "list": false,
-   "rowCount": 1,
+   "rowCount": 0,
    "currency": "EUR",
    "link": {
     "code": "SKG",
@@ -204,34 +141,35 @@
     "cityName": "London",
     "gl": "GB",
     "curr": "GBP"
-   }
+   },
+   "carriedOver": true
   }
  },
  "stats": {
   "ATH": {
-   "calls": 121,
-   "retries": 99,
-   "failedCalls": 112,
-   "exploreFailed": 101,
-   "overCap": 152,
+   "calls": 105,
+   "retries": 101,
+   "failedCalls": 105,
+   "exploreFailed": 105,
+   "overCap": 0,
    "verified": 0,
-   "verifyFailed": 7,
+   "verifyFailed": 0,
    "verifyCached": 0,
-   "verifyLeft": 24,
+   "verifyLeft": 0,
    "verifyRetried": 0,
    "verifyRetryOk": 0,
-   "verifyStopped": "6 instant failures in a row (Google refusing)",
+   "verifyStopped": null,
    "verifyCalls": {
     "ok": 0,
     "empty": 0,
     "slow": 0,
-    "instant": 7,
-    "ms": 7920
+    "instant": 0,
+    "ms": 0
    }
   },
   "EVN": {
    "calls": 105,
-   "retries": 93,
+   "retries": 97,
    "failedCalls": 105,
    "exploreFailed": 105,
    "overCap": 0,
@@ -252,10 +190,10 @@
   },
   "SKG": {
    "calls": 105,
-   "retries": 89,
-   "failedCalls": 103,
-   "exploreFailed": 103,
-   "overCap": 84,
+   "retries": 97,
+   "failedCalls": 105,
+   "exploreFailed": 105,
+   "overCap": 0,
    "verified": 0,
    "verifyFailed": 0,
    "verifyCached": 0,
@@ -272,24 +210,24 @@
    }
   },
   "STN": {
-   "calls": 119,
-   "retries": 99,
-   "failedCalls": 114,
-   "exploreFailed": 101,
-   "overCap": 88,
+   "calls": 105,
+   "retries": 92,
+   "failedCalls": 105,
+   "exploreFailed": 105,
+   "overCap": 0,
    "verified": 0,
-   "verifyFailed": 7,
+   "verifyFailed": 0,
    "verifyCached": 0,
-   "verifyLeft": 54,
+   "verifyLeft": 0,
    "verifyRetried": 0,
    "verifyRetryOk": 0,
-   "verifyStopped": "6 instant failures in a row (Google refusing)",
+   "verifyStopped": null,
    "verifyCalls": {
     "ok": 0,
     "empty": 0,
     "slow": 0,
-    "instant": 7,
-    "ms": 8113
+    "instant": 0,
+    "ms": 0
    }
   }
  }
